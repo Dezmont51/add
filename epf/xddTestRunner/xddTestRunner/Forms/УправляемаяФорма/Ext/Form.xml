@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.4">
 	<AutoTitle>false</AutoTitle>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
@@ -8,7 +8,7 @@
 			<Button name="ФормаИзбранныеТесты_Показать" id="487">
 				<Type>CommandBarButton</Type>
 				<CommandName>Form.Command.ИзбранныеТесты_Показать</CommandName>
-				<ExtendedTooltip name="ФормаИзбранныеТесты_ПоказатьРасширеннаяПодсказка" id="488"/>
+				<ExtendedTooltip name="ФормаИзбранныеТесты_ПоказатьРасширеннаяПодсказка" id="488" />
 			</Button>
 			<Button name="ФормаЗагрузитьТестыПоУмолчанию" id="423">
 				<Type>CommandBarButton</Type>
@@ -24,7 +24,7 @@
 						<v8:content>Загрузить тесты</v8:content>
 					</v8:item>
 				</Title>
-				<ExtendedTooltip name="ФормаЗагрузитьТестыПоУмолчаниюРасширеннаяПодсказка" id="432"/>
+				<ExtendedTooltip name="ФормаЗагрузитьТестыПоУмолчаниюРасширеннаяПодсказка" id="432" />
 			</Button>
 			<Popup name="ПодменюЗагрузитьТесты" id="131">
 				<Title>
@@ -43,7 +43,7 @@
 					<xr:Abs>Picture.png</xr:Abs>
 					<xr:LoadTransparent>false</xr:LoadTransparent>
 				</Picture>
-				<ExtendedTooltip name="ПодменюЗагрузитьТестыРасширеннаяПодсказка" id="433"/>
+				<ExtendedTooltip name="ПодменюЗагрузитьТестыРасширеннаяПодсказка" id="433" />
 				<ChildItems>
 					<ButtonGroup name="ПлагиныЗагрузчики" id="425">
 						<Title>
@@ -58,12 +58,12 @@
 								<v8:content>Плагины загрузчики</v8:content>
 							</v8:item>
 						</ToolTip>
-						<ExtendedTooltip name="ПлагиныЗагрузчикиРасширеннаяПодсказка" id="434"/>
+						<ExtendedTooltip name="ПлагиныЗагрузчикиРасширеннаяПодсказка" id="434" />
 					</ButtonGroup>
 					<Button name="КнопкаЗагрузитьНастройкиИзФайла" id="464">
 						<Type>CommandBarButton</Type>
 						<CommandName>Form.Command.ЗагрузитьНастройкиИзФайла</CommandName>
-						<ExtendedTooltip name="КнопкаЗагрузитьНастройкиИзФайлаРасширеннаяПодсказка" id="465"/>
+						<ExtendedTooltip name="КнопкаЗагрузитьНастройкиИзФайлаРасширеннаяПодсказка" id="465" />
 					</Button>
 					<Popup name="ПодменюИсторияЗагрузкиТестов" id="429">
 						<Title>
@@ -78,15 +78,15 @@
 								<v8:content>История загрузки тестов</v8:content>
 							</v8:item>
 						</ToolTip>
-						<ExtendedTooltip name="ПодменюИсторияЗагрузкиТестовРасширеннаяПодсказка" id="435"/>
+						<ExtendedTooltip name="ПодменюИсторияЗагрузкиТестовРасширеннаяПодсказка" id="435" />
 					</Popup>
 					<ButtonGroup name="ФормаГруппа1" id="470">
-						<ExtendedTooltip name="ФормаГруппа1РасширеннаяПодсказка" id="471"/>
+						<ExtendedTooltip name="ФормаГруппа1РасширеннаяПодсказка" id="471" />
 						<ChildItems>
 							<Button name="ТехническаяИнформация1" id="468">
 								<Type>CommandBarButton</Type>
 								<CommandName>Form.Command.ТехническаяИнформация</CommandName>
-								<ExtendedTooltip name="ТехническаяИнформация1РасширеннаяПодсказка" id="469"/>
+								<ExtendedTooltip name="ТехническаяИнформация1РасширеннаяПодсказка" id="469" />
 							</Button>
 						</ChildItems>
 					</ButtonGroup>
@@ -99,7 +99,7 @@
 					<xr:Abs>Picture.png</xr:Abs>
 					<xr:LoadTransparent>false</xr:LoadTransparent>
 				</Picture>
-				<ExtendedTooltip name="КомандаПерезагрузитьТестыРасширеннаяПодсказка" id="436"/>
+				<ExtendedTooltip name="КомандаПерезагрузитьТестыРасширеннаяПодсказка" id="436" />
 			</Button>
 			<Button name="КомандаВыполнитьВсеТесты" id="30">
 				<Type>CommandBarButton</Type>
@@ -108,13 +108,13 @@
 					<xr:Abs>Picture.png</xr:Abs>
 					<xr:LoadTransparent>false</xr:LoadTransparent>
 				</Picture>
-				<ExtendedTooltip name="КомандаВыполнитьВсеТестыРасширеннаяПодсказка" id="437"/>
+				<ExtendedTooltip name="КомандаВыполнитьВсеТестыРасширеннаяПодсказка" id="437" />
 			</Button>
 			<Button name="ФормаКомандаВыполнитьВыделенныеТесты" id="245">
 				<Type>CommandBarButton</Type>
 				<DefaultButton>true</DefaultButton>
 				<CommandName>Form.Command.КомандаВыполнитьВыделенныеТесты</CommandName>
-				<ExtendedTooltip name="ФормаКомандаВыполнитьВыделенныеТестыРасширеннаяПодсказка" id="438"/>
+				<ExtendedTooltip name="ФормаКомандаВыполнитьВыделенныеТестыРасширеннаяПодсказка" id="438" />
 			</Button>
 			<Popup name="ГруппаВнешниеИнструменты" id="126">
 				<EnableContentChange>true</EnableContentChange>
@@ -130,48 +130,48 @@
 						<v8:content>Внешние инструменты</v8:content>
 					</v8:item>
 				</ToolTip>
-				<ExtendedTooltip name="ГруппаВнешниеИнструментыРасширеннаяПодсказка" id="439"/>
+				<ExtendedTooltip name="ГруппаВнешниеИнструментыРасширеннаяПодсказка" id="439" />
 				<ChildItems>
 					<ButtonGroup name="Группа8" id="472">
-						<ExtendedTooltip name="Группа8РасширеннаяПодсказка" id="473"/>
+						<ExtendedTooltip name="Группа8РасширеннаяПодсказка" id="473" />
 						<ChildItems>
 							<Button name="ТехническаяИнформация" id="474">
 								<Type>CommandBarButton</Type>
 								<CommandName>Form.Command.ТехническаяИнформация</CommandName>
-								<ExtendedTooltip name="ТехническаяИнформацияРасширеннаяПодсказка" id="475"/>
+								<ExtendedTooltip name="ТехническаяИнформацияРасширеннаяПодсказка" id="475" />
 							</Button>
 						</ChildItems>
 					</ButtonGroup>
 					<ButtonGroup name="ФормаГруппа3" id="478">
-						<ExtendedTooltip name="ФормаГруппа3РасширеннаяПодсказка" id="479"/>
+						<ExtendedTooltip name="ФормаГруппа3РасширеннаяПодсказка" id="479" />
 					</ButtonGroup>
 					<Button name="КомандаГенераторМакетовДанных" id="71">
 						<Type>CommandBarButton</Type>
 						<CommandName>Form.Command.ГенераторМакетовДанных</CommandName>
-						<ExtendedTooltip name="КомандаГенераторМакетовДанныхРасширеннаяПодсказка" id="440"/>
+						<ExtendedTooltip name="КомандаГенераторМакетовДанныхРасширеннаяПодсказка" id="440" />
 					</Button>
 					<Button name="ФормаИнструментУправленияДымовымиТестами" id="466">
 						<Type>CommandBarButton</Type>
 						<CommandName>Form.Command.ИнструментУправленияДымовымиТестами</CommandName>
-						<ExtendedTooltip name="ФормаИнструментУправленияДымовымиТестамиРасширеннаяПодсказка" id="467"/>
+						<ExtendedTooltip name="ФормаИнструментУправленияДымовымиТестамиРасширеннаяПодсказка" id="467" />
 					</Button>
 					<Button name="КомандаПоказатьГУИД" id="73">
 						<Type>CommandBarButton</Type>
 						<CommandName>Form.Command.ПоказатьГУИД</CommandName>
-						<ExtendedTooltip name="КомандаПоказатьГУИДРасширеннаяПодсказка" id="441"/>
+						<ExtendedTooltip name="КомандаПоказатьГУИДРасширеннаяПодсказка" id="441" />
 					</Button>
 					<ButtonGroup name="ФормаГруппа2" id="476">
-						<ExtendedTooltip name="ФормаГруппа2РасширеннаяПодсказка" id="477"/>
+						<ExtendedTooltip name="ФормаГруппа2РасширеннаяПодсказка" id="477" />
 						<ChildItems>
 							<Button name="ФормаКонвертерТестов" id="430">
 								<Type>CommandBarButton</Type>
 								<CommandName>Form.Command.КонвертерТестов</CommandName>
-								<ExtendedTooltip name="ФормаКонвертерТестовРасширеннаяПодсказка" id="442"/>
+								<ExtendedTooltip name="ФормаКонвертерТестовРасширеннаяПодсказка" id="442" />
 							</Button>
 							<Button name="ФормаПреобразоватьЖурналДействийПользователяВТест" id="431">
 								<Type>CommandBarButton</Type>
 								<CommandName>Form.Command.ПреобразоватьЖурналДействийПользователяВТест</CommandName>
-								<ExtendedTooltip name="ФормаПреобразоватьЖурналДействийПользователяВТестРасширеннаяПодсказка" id="443"/>
+								<ExtendedTooltip name="ФормаПреобразоватьЖурналДействийПользователяВТестРасширеннаяПодсказка" id="443" />
 							</Button>
 						</ChildItems>
 					</ButtonGroup>
@@ -181,12 +181,12 @@
 				<Type>CommandBarButton</Type>
 				<Representation>PictureAndText</Representation>
 				<CommandName>Form.Command.КомандаПерезагрузитьФорму</CommandName>
-				<ExtendedTooltip name="ФормаКомандаПерезагрузитьФормуРасширеннаяПодсказка" id="444"/>
+				<ExtendedTooltip name="ФормаКомандаПерезагрузитьФормуРасширеннаяПодсказка" id="444" />
 			</Button>
 			<Button name="ФормаИзменитьФорму" id="356">
 				<Type>CommandBarButton</Type>
 				<CommandName>Form.StandardCommand.CustomizeForm</CommandName>
-				<ExtendedTooltip name="ФормаИзменитьФормуРасширеннаяПодсказка" id="445"/>
+				<ExtendedTooltip name="ФормаИзменитьФормуРасширеннаяПодсказка" id="445" />
 			</Button>
 		</ChildItems>
 	</AutoCommandBar>
@@ -194,6 +194,7 @@
 		<Event name="OnOpen">ПриОткрытии</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 		<Event name="OnClose">ПриЗакрытии</Event>
+		<Event name="BeforeClose">ПередЗакрытием</Event>
 	</Events>
 	<ChildItems>
 		<UsualGroup name="ГруппаЛевоПраво" id="512">
@@ -212,7 +213,7 @@
 			<Group>AlwaysHorizontal</Group>
 			<Representation>None</Representation>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ГруппаЛевоПравоРасширеннаяПодсказка" id="513"/>
+			<ExtendedTooltip name="ГруппаЛевоПравоРасширеннаяПодсказка" id="513" />
 			<ChildItems>
 				<UsualGroup name="ГруппаЛево" id="514">
 					<Title>
@@ -230,7 +231,7 @@
 					<Group>Vertical</Group>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="ГруппаЛевоРасширеннаяПодсказка" id="515"/>
+					<ExtendedTooltip name="ГруппаЛевоРасширеннаяПодсказка" id="515" />
 					<ChildItems>
 						<UsualGroup name="ГруппаДеревоТестов" id="124">
 							<Title>
@@ -249,7 +250,7 @@
 							<Behavior>Usual</Behavior>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ГруппаДеревоТестовРасширеннаяПодсказка" id="446"/>
+							<ExtendedTooltip name="ГруппаДеревоТестовРасширеннаяПодсказка" id="446" />
 							<ChildItems>
 								<Table name="ДеревоТестов" id="404">
 									<Representation>Tree</Representation>
@@ -273,42 +274,42 @@
 											<Button name="ДеревоТестовКонтекстноеМенюКомандаВыполнитьВыделенныеТесты" id="427">
 												<Type>CommandBarButton</Type>
 												<CommandName>Form.Command.КомандаВыполнитьВыделенныеТесты</CommandName>
-												<ExtendedTooltip name="ДеревоТестовКонтекстноеМенюКомандаВыполнитьВыделенныеТестыРасширеннаяПодсказка" id="447"/>
+												<ExtendedTooltip name="ДеревоТестовКонтекстноеМенюКомандаВыполнитьВыделенныеТестыРасширеннаяПодсказка" id="447" />
 											</Button>
 											<Button name="ДеревоТестовКонтекстноеМенюИзбранныеТесты_Добавить" id="489">
 												<Type>CommandBarButton</Type>
-												<CommandName>Form.Command.ИзбранныеТесты_Добавить</CommandName>
-												<ExtendedTooltip name="ДеревоТестовКонтекстноеМенюИзбранныеТесты_ДобавитьРасширеннаяПодсказка" id="490"/>
+												<CommandName>Form.Command.ИзбранныеТесты_ДобавитьВИзбранное</CommandName>
+												<ExtendedTooltip name="ДеревоТестовКонтекстноеМенюИзбранныеТесты_ДобавитьРасширеннаяПодсказка" id="490" />
 											</Button>
 										</ChildItems>
 									</ContextMenu>
 									<AutoCommandBar name="ДеревоТестовКоманднаяПанель" id="406">
 										<Autofill>false</Autofill>
 									</AutoCommandBar>
-									<ExtendedTooltip name="ДеревоТестовРасширеннаяПодсказка" id="448"/>
+									<ExtendedTooltip name="ДеревоТестовРасширеннаяПодсказка" id="448" />
 									<SearchStringAddition name="ДеревоТестовСтрокаПоиска" id="449">
 										<AdditionSource>
 											<Item>ДеревоТестов</Item>
 											<Type>SearchStringRepresentation</Type>
 										</AdditionSource>
-										<ContextMenu name="ДеревоТестовСтрокаПоискаКонтекстноеМеню" id="450"/>
-										<ExtendedTooltip name="ДеревоТестовСтрокаПоискаРасширеннаяПодсказка" id="451"/>
+										<ContextMenu name="ДеревоТестовСтрокаПоискаКонтекстноеМеню" id="450" />
+										<ExtendedTooltip name="ДеревоТестовСтрокаПоискаРасширеннаяПодсказка" id="451" />
 									</SearchStringAddition>
 									<ViewStatusAddition name="ДеревоТестовСостояниеПросмотра" id="452">
 										<AdditionSource>
 											<Item>ДеревоТестов</Item>
 											<Type>ViewStatusRepresentation</Type>
 										</AdditionSource>
-										<ContextMenu name="ДеревоТестовСостояниеПросмотраКонтекстноеМеню" id="453"/>
-										<ExtendedTooltip name="ДеревоТестовСостояниеПросмотраРасширеннаяПодсказка" id="454"/>
+										<ContextMenu name="ДеревоТестовСостояниеПросмотраКонтекстноеМеню" id="453" />
+										<ExtendedTooltip name="ДеревоТестовСостояниеПросмотраРасширеннаяПодсказка" id="454" />
 									</ViewStatusAddition>
 									<SearchControlAddition name="ДеревоТестовУправлениеПоиском" id="455">
 										<AdditionSource>
 											<Item>ДеревоТестов</Item>
 											<Type>SearchControl</Type>
 										</AdditionSource>
-										<ContextMenu name="ДеревоТестовУправлениеПоискомКонтекстноеМеню" id="456"/>
-										<ExtendedTooltip name="ДеревоТестовУправлениеПоискомРасширеннаяПодсказка" id="457"/>
+										<ContextMenu name="ДеревоТестовУправлениеПоискомКонтекстноеМеню" id="456" />
+										<ExtendedTooltip name="ДеревоТестовУправлениеПоискомРасширеннаяПодсказка" id="457" />
 									</SearchControlAddition>
 									<ChildItems>
 										<PictureField name="ДеревоТестовСостояние" id="411">
@@ -320,14 +321,14 @@
 												<xr:LoadTransparent>false</xr:LoadTransparent>
 											</ValuesPicture>
 											<FileDragMode>AsFile</FileDragMode>
-											<ContextMenu name="ДеревоТестовСостояниеКонтекстноеМеню" id="412"/>
-											<ExtendedTooltip name="ДеревоТестовСостояниеРасширеннаяПодсказка" id="458"/>
+											<ContextMenu name="ДеревоТестовСостояниеКонтекстноеМеню" id="412" />
+											<ExtendedTooltip name="ДеревоТестовСостояниеРасширеннаяПодсказка" id="458" />
 										</PictureField>
 										<InputField name="ДеревоТестовИмя" id="414">
 											<DataPath>ДеревоТестов.Имя</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<ContextMenu name="ДеревоТестовИмяКонтекстноеМеню" id="415"/>
-											<ExtendedTooltip name="ДеревоТестовИмяРасширеннаяПодсказка" id="459"/>
+											<ContextMenu name="ДеревоТестовИмяКонтекстноеМеню" id="415" />
+											<ExtendedTooltip name="ДеревоТестовИмяРасширеннаяПодсказка" id="459" />
 										</InputField>
 										<InputField name="ДеревоТестовКоличествоТестов" id="408">
 											<DataPath>ДеревоТестов.КоличествоТестов</DataPath>
@@ -338,20 +339,20 @@
 												</v8:item>
 											</Title>
 											<EditMode>EnterOnInput</EditMode>
-											<ContextMenu name="ДеревоТестовКоличествоТестовКонтекстноеМеню" id="409"/>
-											<ExtendedTooltip name="ДеревоТестовКоличествоТестовРасширеннаяПодсказка" id="460"/>
+											<ContextMenu name="ДеревоТестовКоличествоТестовКонтекстноеМеню" id="409" />
+											<ExtendedTooltip name="ДеревоТестовКоличествоТестовРасширеннаяПодсказка" id="460" />
 										</InputField>
 										<InputField name="ДеревоТестовВремяВыполнения" id="417">
 											<DataPath>ДеревоТестов.ВремяВыполнения</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<ContextMenu name="ДеревоТестовВремяВыполненияКонтекстноеМеню" id="418"/>
-											<ExtendedTooltip name="ДеревоТестовВремяВыполненияРасширеннаяПодсказка" id="461"/>
+											<ContextMenu name="ДеревоТестовВремяВыполненияКонтекстноеМеню" id="418" />
+											<ExtendedTooltip name="ДеревоТестовВремяВыполненияРасширеннаяПодсказка" id="461" />
 										</InputField>
 										<InputField name="ДеревоТестовПуть" id="420">
 											<DataPath>ДеревоТестов.Путь</DataPath>
 											<EditMode>EnterOnInput</EditMode>
-											<ContextMenu name="ДеревоТестовПутьКонтекстноеМеню" id="421"/>
-											<ExtendedTooltip name="ДеревоТестовПутьРасширеннаяПодсказка" id="462"/>
+											<ContextMenu name="ДеревоТестовПутьКонтекстноеМеню" id="421" />
+											<ExtendedTooltip name="ДеревоТестовПутьРасширеннаяПодсказка" id="462" />
 										</InputField>
 									</ChildItems>
 								</Table>
@@ -374,15 +375,15 @@
 							<Behavior>Usual</Behavior>
 							<Representation>None</Representation>
 							<ShowTitle>false</ShowTitle>
-							<ExtendedTooltip name="ГруппаИнформацияПодвалРасширеннаяПодсказка" id="481"/>
+							<ExtendedTooltip name="ГруппаИнформацияПодвалРасширеннаяПодсказка" id="481" />
 							<ChildItems>
 								<ProgressBarField name="ИндикаторВыполнения" id="129">
 									<DataPath>ИндикаторВыполнения</DataPath>
 									<TitleLocation>None</TitleLocation>
 									<Representation>Broken</Representation>
 									<ShowPercent>true</ShowPercent>
-									<ContextMenu name="ИндикаторВыполненияКонтекстноеМеню" id="130"/>
-									<ExtendedTooltip name="ИндикаторВыполненияРасширеннаяПодсказка" id="463"/>
+									<ContextMenu name="ИндикаторВыполненияКонтекстноеМеню" id="130" />
+									<ExtendedTooltip name="ИндикаторВыполненияРасширеннаяПодсказка" id="463" />
 								</ProgressBarField>
 								<LabelDecoration name="ДекорацияНастройкиЗагружены" id="482">
 									<AutoMaxWidth>false</AutoMaxWidth>
@@ -399,11 +400,11 @@
 											<Button name="ДекорацияНастройкиЗагруженыКонтекстноеМенюКнопка1" id="485">
 												<Type>CommandBarButton</Type>
 												<CommandName>Form.Command.УдалитьНастройку</CommandName>
-												<ExtendedTooltip name="ДекорацияНастройкиЗагруженыКонтекстноеМенюКнопка1РасширеннаяПодсказка" id="486"/>
+												<ExtendedTooltip name="ДекорацияНастройкиЗагруженыКонтекстноеМенюКнопка1РасширеннаяПодсказка" id="486" />
 											</Button>
 										</ChildItems>
 									</ContextMenu>
-									<ExtendedTooltip name="ДекорацияНастройкиЗагруженыРасширеннаяПодсказка" id="484"/>
+									<ExtendedTooltip name="ДекорацияНастройкиЗагруженыРасширеннаяПодсказка" id="484" />
 									<Events>
 										<Event name="Click">ЗагрузитьНастройкиИзФайла</Event>
 									</Events>
@@ -427,7 +428,7 @@
 					</ToolTip>
 					<Representation>None</Representation>
 					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="ГруппаПравоРасширеннаяПодсказка" id="559"/>
+					<ExtendedTooltip name="ГруппаПравоРасширеннаяПодсказка" id="559" />
 					<ChildItems>
 						<UsualGroup name="ГруппаИзбранныеТесты" id="491">
 							<Title>
@@ -436,69 +437,172 @@
 									<v8:content>Избранные тесты</v8:content>
 								</v8:item>
 							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа избранные тесты</v8:content>
+								</v8:item>
+							</ToolTip>
 							<Group>Vertical</Group>
-							<Behavior>Usual</Behavior>
 							<Representation>StrongSeparation</Representation>
-							<ExtendedTooltip name="ГруппаИзбранныеТестыРасширеннаяПодсказка" id="492"/>
+							<ExtendedTooltip name="ГруппаИзбранныеТестыРасширеннаяПодсказка" id="492" />
 							<ChildItems>
-								<Table name="ИзбранныеТесты" id="493">
-									<Representation>List</Representation>
+								<UsualGroup name="ГруппаИзбранныеТестыПредупреждениеСохранитьВБазу" id="541">
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаИзбранныеТестыПредупреждениеСохранитьВБазуРасширеннаяПодсказка" id="542" />
+									<ChildItems>
+										<UsualGroup name="ГруппаИзбранныеТестыПредупреждениеСохранитьВБазуНадпись" id="545">
+											<Group>AlwaysHorizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаИзбранныеТестыПредупреждениеСохранитьВБазуНадписьРасширеннаяПодсказка" id="546" />
+											<ChildItems>
+												<PictureDecoration name="ИзбранныеТестыПредупреждениеСохранитьВБазуКартинка" id="550">
+													<Picture>
+														<xr:Ref>StdPicture.AppearanceExclamationMarkIcon</xr:Ref>
+														<xr:LoadTransparent>true</xr:LoadTransparent>
+													</Picture>
+													<ContextMenu name="ИзбранныеТестыПредупреждениеСохранитьВБазуКартинкаКонтекстноеМеню" id="551" />
+													<ExtendedTooltip name="ИзбранныеТестыПредупреждениеСохранитьВБазуКартинкаРасширеннаяПодсказка" id="552" />
+												</PictureDecoration>
+												<LabelDecoration name="ИзбранныеТестыПредупреждениеСохранитьВБазуНадпись" id="547">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Состав избарнных тестов был изменен.
+Требуется сохранить!</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ИзбранныеТестыПредупреждениеСохранитьВБазуНадписьКонтекстноеМеню" id="548" />
+													<ExtendedTooltip name="ИзбранныеТестыПредупреждениеСохранитьВБазуНадписьРасширеннаяПодсказка" id="549" />
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+										<Button name="ИзбранныеТесты_СохранитьВБазу" id="543">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ИзбранныеТесты_СохранитьВБазу</CommandName>
+											<ExtendedTooltip name="ИзбранныеТесты_СохранитьВБазуРасширеннаяПодсказка" id="544" />
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+								<Table name="ИзбранныеТесты" id="516">
+									<Representation>Tree</Representation>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
 									<EnableStartDrag>true</EnableStartDrag>
 									<EnableDrag>true</EnableDrag>
-									<FileDragMode>AsFile</FileDragMode>
 									<DataPath>ИзбранныеТесты</DataPath>
+									<RowPictureDataPath>ИзбранныеТесты.ИконкаУзла</RowPictureDataPath>
 									<CommandSet>
 										<ExcludedCommand>Add</ExcludedCommand>
+										<ExcludedCommand>CancelSearch</ExcludedCommand>
+										<ExcludedCommand>Change</ExcludedCommand>
+										<ExcludedCommand>Copy</ExcludedCommand>
+										<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+										<ExcludedCommand>EndEdit</ExcludedCommand>
+										<ExcludedCommand>Find</ExcludedCommand>
+										<ExcludedCommand>FindByCurrentValue</ExcludedCommand>
+										<ExcludedCommand>MoveDown</ExcludedCommand>
+										<ExcludedCommand>MoveUp</ExcludedCommand>
+										<ExcludedCommand>OutputList</ExcludedCommand>
+										<ExcludedCommand>SearchEverywhere</ExcludedCommand>
+										<ExcludedCommand>SearchHistory</ExcludedCommand>
+										<ExcludedCommand>SelectAll</ExcludedCommand>
+										<ExcludedCommand>ShowMultipleSelection</ExcludedCommand>
+										<ExcludedCommand>ShowRowRearrangement</ExcludedCommand>
+										<ExcludedCommand>SortListAsc</ExcludedCommand>
+										<ExcludedCommand>SortListDesc</ExcludedCommand>
 									</CommandSet>
-									<RowFilter xsi:nil="true"/>
-									<ContextMenu name="ИзбранныеТестыКонтекстноеМеню" id="494"/>
-									<AutoCommandBar name="ИзбранныеТестыКоманднаяПанель" id="495"/>
-									<ExtendedTooltip name="ИзбранныеТестыРасширеннаяПодсказка" id="496"/>
-									<SearchStringAddition name="ИзбранныеТестыСтрокаПоиска" id="497">
+									<SearchStringLocation>None</SearchStringLocation>
+									<ViewStatusLocation>None</ViewStatusLocation>
+									<ContextMenu name="ИзбранныеТестыКонтекстноеМеню" id="517">
+										<ChildItems>
+											<Button name="ИзбранныеТестыКонтекстноеМенюИзбранныеТесты_Выполнить" id="565">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ИзбранныеТесты_Выполнить</CommandName>
+												<ExtendedTooltip name="ИзбранныеТестыКонтекстноеМенюИзбранныеТесты_ВыполнитьРасширеннаяПодсказка" id="566" />
+											</Button>
+										</ChildItems>
+									</ContextMenu>
+									<AutoCommandBar name="ИзбранныеТестыКоманднаяПанель" id="518">
+										<ChildItems>
+											<Button name="ИзбранныеТестыИзбранныеТесты_ЗагрузитьИзБазы" id="557">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ИзбранныеТесты_ЗагрузитьИзБазы</CommandName>
+												<ExtendedTooltip name="ИзбранныеТестыИзбранныеТесты_ЗагрузитьИзБазыРасширеннаяПодсказка" id="600" />
+											</Button>
+											<Button name="ИзбранныеТестыИзбранныеТесты_Выполнить" id="561">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ИзбранныеТесты_Выполнить</CommandName>
+												<ExtendedTooltip name="ИзбранныеТестыИзбранныеТесты_ВыполнитьРасширеннаяПодсказка" id="562" />
+											</Button>
+											<ButtonGroup name="ИзбранныеТестыГруппаКнопокЗагрузитьВыгрузитьВФайл" id="553">
+												<ExtendedTooltip name="ИзбранныеТестыГруппаКнопокЗагрузитьВыгрузитьВФайлРасширеннаяПодсказка" id="554" />
+												<ChildItems>
+													<Button name="ИзбранныеТестыИзбранныеТесты_ЗагрузитьИзФайла" id="535">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.ИзбранныеТесты_ЗагрузитьИзФайла</CommandName>
+														<ExtendedTooltip name="ИзбранныеТестыИзбранныеТесты_ЗагрузитьИзФайлаРасширеннаяПодсказка" id="536" />
+													</Button>
+													<Button name="ИзбранныеТестыИзбранныеТесты_ВыгрузитьВФайл" id="555">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.ИзбранныеТесты_ВыгрузитьВФайл</CommandName>
+														<ExtendedTooltip name="ИзбранныеТестыИзбранныеТесты_ВыгрузитьВФайлРасширеннаяПодсказка" id="556" />
+													</Button>
+												</ChildItems>
+											</ButtonGroup>
+											<Button name="ИзбранныеТестыУдалить" id="563">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Item.ИзбранныеТесты.StandardCommand.Delete</CommandName>
+												<ExtendedTooltip name="ИзбранныеТестыУдалитьРасширеннаяПодсказка" id="564" />
+											</Button>
+										</ChildItems>
+									</AutoCommandBar>
+									<ExtendedTooltip name="ИзбранныеТестыРасширеннаяПодсказка" id="519" />
+									<SearchStringAddition name="ИзбранныеТестыСтрокаПоиска" id="520">
 										<AdditionSource>
 											<Item>ИзбранныеТесты</Item>
 											<Type>SearchStringRepresentation</Type>
 										</AdditionSource>
-										<ContextMenu name="ИзбранныеТестыСтрокаПоискаКонтекстноеМеню" id="498"/>
-										<ExtendedTooltip name="ИзбранныеТестыСтрокаПоискаРасширеннаяПодсказка" id="499"/>
+										<ContextMenu name="ИзбранныеТестыСтрокаПоискаКонтекстноеМеню" id="521" />
+										<ExtendedTooltip name="ИзбранныеТестыСтрокаПоискаРасширеннаяПодсказка" id="522" />
 									</SearchStringAddition>
-									<ViewStatusAddition name="ИзбранныеТестыСостояниеПросмотра" id="500">
+									<ViewStatusAddition name="ИзбранныеТестыСостояниеПросмотра" id="523">
 										<AdditionSource>
 											<Item>ИзбранныеТесты</Item>
 											<Type>ViewStatusRepresentation</Type>
 										</AdditionSource>
-										<ContextMenu name="ИзбранныеТестыСостояниеПросмотраКонтекстноеМеню" id="501"/>
-										<ExtendedTooltip name="ИзбранныеТестыСостояниеПросмотраРасширеннаяПодсказка" id="502"/>
+										<ContextMenu name="ИзбранныеТестыСостояниеПросмотраКонтекстноеМеню" id="524" />
+										<ExtendedTooltip name="ИзбранныеТестыСостояниеПросмотраРасширеннаяПодсказка" id="525" />
 									</ViewStatusAddition>
-									<SearchControlAddition name="ИзбранныеТестыУправлениеПоиском" id="503">
+									<SearchControlAddition name="ИзбранныеТестыУправлениеПоиском" id="526">
 										<AdditionSource>
 											<Item>ИзбранныеТесты</Item>
 											<Type>SearchControl</Type>
 										</AdditionSource>
-										<ContextMenu name="ИзбранныеТестыУправлениеПоискомКонтекстноеМеню" id="504"/>
-										<ExtendedTooltip name="ИзбранныеТестыУправлениеПоискомРасширеннаяПодсказка" id="505"/>
+										<ContextMenu name="ИзбранныеТестыУправлениеПоискомКонтекстноеМеню" id="527" />
+										<ExtendedTooltip name="ИзбранныеТестыУправлениеПоискомРасширеннаяПодсказка" id="528" />
 									</SearchControlAddition>
 									<Events>
 										<Event name="Selection">ИзбранныеТестыВыбор</Event>
 										<Event name="AfterDeleteRow">ИзбранныеТестыПослеУдаления</Event>
 									</Events>
 									<ChildItems>
-										<InputField name="ИзбранныеТестыИмя" id="506">
+										<PictureField name="ИзбранныеТестыСостояние" id="529">
+											<DataPath>ИзбранныеТесты.Состояние</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<TitleLocation>None</TitleLocation>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ИзбранныеТестыСостояниеКонтекстноеМеню" id="530" />
+											<ExtendedTooltip name="ИзбранныеТестыСостояниеРасширеннаяПодсказка" id="531" />
+										</PictureField>
+										<InputField name="ИзбранныеТестыИмя" id="532">
 											<DataPath>ИзбранныеТесты.Имя</DataPath>
 											<ReadOnly>true</ReadOnly>
 											<EditMode>EnterOnInput</EditMode>
 											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-											<ContextMenu name="ИзбранныеТестыИмяКонтекстноеМеню" id="507"/>
-											<ExtendedTooltip name="ИзбранныеТестыИмяРасширеннаяПодсказка" id="508"/>
-										</InputField>
-										<InputField name="ИзбранныеТестыПуть" id="509">
-											<DataPath>ИзбранныеТесты.Путь</DataPath>
-											<ReadOnly>true</ReadOnly>
-											<EditMode>EnterOnInput</EditMode>
-											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
-											<ContextMenu name="ИзбранныеТестыПутьКонтекстноеМеню" id="510"/>
-											<ExtendedTooltip name="ИзбранныеТестыПутьРасширеннаяПодсказка" id="511"/>
+											<ContextMenu name="ИзбранныеТестыИмяКонтекстноеМеню" id="533" />
+											<ExtendedTooltip name="ИзбранныеТестыИмяРасширеннаяПодсказка" id="534" />
 										</InputField>
 									</ChildItems>
 								</Table>
@@ -678,7 +782,7 @@
 					<v8:content>Идентификатор загрузчика</v8:content>
 				</v8:item>
 			</Title>
-			<Type/>
+			<Type />
 		</Attribute>
 		<Attribute name="ДеревоОтЗагрузчика" id="5">
 			<Title>
@@ -687,7 +791,7 @@
 					<v8:content>Дерево от загрузчика</v8:content>
 				</v8:item>
 			</Title>
-			<Type/>
+			<Type />
 		</Attribute>
 		<Attribute name="ЭтоПакетныйЗапуск" id="18">
 			<Title>
@@ -741,10 +845,26 @@
 				</v8:item>
 			</Title>
 			<Type>
-				<v8:Type>v8:ValueTable</v8:Type>
+				<v8:Type>v8:ValueTree</v8:Type>
 			</Type>
 			<Columns>
-				<Column name="Имя" id="1">
+				<Column name="Состояние" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Состояние</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>1</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Имя" id="2">
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -759,7 +879,7 @@
 						</v8:StringQualifiers>
 					</Type>
 				</Column>
-				<Column name="Путь" id="2">
+				<Column name="Путь" id="3">
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -774,8 +894,114 @@
 						</v8:StringQualifiers>
 					</Type>
 				</Column>
+				<Column name="ИконкаУзла" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Иконка узла</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>1</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Выполняемый" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выполняемый</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Сохраняемый" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сохраняемый</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="НеизвестныйТест" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Неизвестный тест</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
 			</Columns>
 		</Attribute>
+		<Attribute name="ИзбранныеТесты_ЗакрытьБезСохраненияВБазеДанных" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Избранные тесты закрыть без сохранения в базе данных</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ИзбранныеТесты</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ИзбранныеТесты.Сохраняемый</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветТекста</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">auto</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ИзбранныеТесты</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ИзбранныеТесты.НеизвестныйТест</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветТекста</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">style:SpecialTextColor</dcscor:value>
+					</dcscor:item>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Шрифт</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Font" ref="sys:DefaultGUIFont" bold="false" italic="false" underline="false" strikeout="true" kind="WindowsFont" />
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
 	</Attributes>
 	<Commands>
 		<Command name="КомандаВыполнитьВсеТесты" id="3">
@@ -999,26 +1225,7 @@
 			<Action>ТехническаяИнформация</Action>
 			<CurrentRowUse>DontUse</CurrentRowUse>
 		</Command>
-		<Command name="ИзбранныеТесты_Добавить" id="16">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Добавить в избранные</v8:content>
-				</v8:item>
-			</Title>
-			<ToolTip>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Добавить выбранный тест в избранные</v8:content>
-				</v8:item>
-			</ToolTip>
-			<Picture>
-				<xr:Ref>StdPicture.AddToFavorites</xr:Ref>
-				<xr:LoadTransparent>true</xr:LoadTransparent>
-			</Picture>
-			<Action>ИзбранныеТесты_Добавить</Action>
-			<CurrentRowUse>DontUse</CurrentRowUse>
-		</Command>
+
 		<Command name="ИзбранныеТесты_Показать" id="17">
 			<Title>
 				<v8:item>
@@ -1054,6 +1261,122 @@
 			</ToolTip>
 			<Action>УдалитьНастройку</Action>
 			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ИзбранныеТесты_ЗагрузитьИзФайла" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить из файла</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить избранные тесты из файла</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.OpenFile</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ИзбранныеТесты_ЗагрузитьИзФайла</Action>
+		</Command>
+		<Command name="ИзбранныеТесты_СохранитьВБазу" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить в базе данных</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить избранные тесты в базу данных</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Write</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ИзбранныеТесты_СохранитьВБазу</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="ИзбранныеТесты_ВыгрузитьВФайл" id="32">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить в файл</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгрузить в файл избранные тесты</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.SaveFile</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ИзбранныеТесты_ВыгрузитьВФайл</Action>
+		</Command>
+		<Command name="ИзбранныеТесты_ЗагрузитьИзБазы" id="33">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить избранные тесты</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить избранные тесты из базы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Refresh</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ИзбранныеТесты_ЗагрузитьИзБазы</Action>
+		</Command>
+		<Command name="ИзбранныеТесты_ДобавитьВИзбранное" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить в избранное</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить в избранные тесты</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.AddToFavorites</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ИзбранныеТесты_ДобавитьВИзбранное</Action>
+		</Command>
+		<Command name="ИзбранныеТесты_Выполнить" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить выбранные избранные тесты</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.GenerateReport</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ИзбранныеТесты_Выполнить</Action>
+			<Representation>TextPicture</Representation>
 		</Command>
 	</Commands>
 	<Parameters>
